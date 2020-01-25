@@ -2,7 +2,8 @@
 
 | päivä | aika | mitä tein  |
 | :----:|:-----| :-----|
-| 25.1. | 2    | perusasetelma: git-repo, react-appi, ESLint ja material-UI|
+| 25.1. | 2    | perusasetelma: git-repo, react-appi, ESLint ja material-UI |
+| 25.1. | 2    | projektin pääpiirteiden suunnittelu |
 | 26.1. | x    | y |
 | 27.1. | x    | y |
 | 28.1. | x    | y |
