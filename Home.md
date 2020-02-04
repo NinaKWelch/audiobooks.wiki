@@ -6,8 +6,9 @@
 | 25.1. | 2    | projektin pääpiirteiden suunnittelu |
 | 25.1. | 2    | perus kehitystietokanta ja kirjaesimerkki |
 | 28.1. | 3.5  | äänitteen linkittäminen tekstiin |
-| 28.1. | x    | y |
-| yht   | xx   | | 
+| 02.2. | 6    | muutoksia kehitystietokantaan ja sovellusrakenteeseen |
+| 03.2  | 4    | muutoksia kehitystietokantaan ja sovellusrakenteeseen |
+| 04.2  | 6.5  | audio-elementin kehittäminen |
 
 - [projektin toteutus](https://github.com/fullstackopen-2019/misc/blob/master/projekti.md)
 - [kirjanpitoesimerkki](https://github.com/mluukkai/OtmTodoApp/blob/master/dokumentaatio/tuntikirjanpito.md)
