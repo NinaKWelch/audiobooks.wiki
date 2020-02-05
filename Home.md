@@ -10,6 +10,7 @@
 | 3.2.  | 4    | muutoksia kehitystietokantaan ja sovellusrakenteeseen |
 | 4.2.  | 6.5  | audio-elementin kehittäminen |
 | 5.2.  | 3    | audio-elementin kehittäminen |
+| 5.2.  | 1    | muutoksia kehitystietokantaan ja sovellusrakenteeseen |
 
 - [projektin toteutus](https://github.com/fullstackopen-2019/misc/blob/master/projekti.md)
 - [kirjanpitoesimerkki](https://github.com/mluukkai/OtmTodoApp/blob/master/dokumentaatio/tuntikirjanpito.md)
