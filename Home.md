@@ -11,6 +11,8 @@
 | 4.2.  | 6.5  | audio-elementin kehittäminen |
 | 5.2.  | 3    | audio-elementin kehittäminen |
 | 5.2.  | 2    | muutoksia kehitystietokantaan ja sovellusrakenteeseen |
+| 6.2.  | 6    | audio-elementin kehittäminen ja äänitteen linkittäminen tekstiin |
+| 7.2.  | 1.5  | audio-elementin kehittäminen ja äänitteen linkittäminen tekstiin |
 
 - [projektin toteutus](https://github.com/fullstackopen-2019/misc/blob/master/projekti.md)
 - [kirjanpitoesimerkki](https://github.com/mluukkai/OtmTodoApp/blob/master/dokumentaatio/tuntikirjanpito.md)
