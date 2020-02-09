@@ -15,6 +15,7 @@
 | 7.2.  | 1.5  | audio-elementin kehittäminen ja äänitteen linkittäminen tekstiin |
 | 9.2.  | 3    | kehitystietokannan jako osa-alueisiin |
 | 9.2.  | 3    | viiden uuden kirjan linkit lisätty tietokantaan |
+| 9.2.  | 1    | kirjakerho- ja käyttäjäesimerkit lisätty tietokantaan |
 
 - [projektin toteutus](https://github.com/fullstackopen-2019/misc/blob/master/projekti.md)
 - [kirjanpitoesimerkki](https://github.com/mluukkai/OtmTodoApp/blob/master/dokumentaatio/tuntikirjanpito.md)
