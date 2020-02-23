@@ -27,7 +27,7 @@
 | 20.2. | 2.5  | react-routerin reititystä |
 | 21.2. | 8.5  | material ui -tyylien koodausta |
 | 22.2. | 5    | ref:n käyttöönotto audio-elementissä ja komponentin jakoa pienimpiin osiin |
-| 23.2. | 7    | tekstin linkittäminen äänitykseen |
+| 23.2. | 7    | tekstin linkittäminen äänitykseen ja muita parannuksia |
 
 - [projektin toteutus](https://github.com/fullstackopen-2019/misc/blob/master/projekti.md)
 - [kirjanpitoesimerkki](https://github.com/mluukkai/OtmTodoApp/blob/master/dokumentaatio/tuntikirjanpito.md)
