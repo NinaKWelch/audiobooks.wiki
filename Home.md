@@ -20,10 +20,13 @@
 | 11.2. | 5    | laajemman tietokannan lisäys kehitystietokantaan |
 | 11.2. | 5    | laajemman tietokannan lisäys kehitystietokantaan |
 | 12.2. | 7    | reduxin käyttöönotto ja tietokannan reducerit |
-| 15.2. | 6.5  | react-routerin  muutoksia komponettehin |
+| 15.2. | 6.5  | react-routerin reititystä ja muutoksia komponentteihin |
 | 16.2. | 1    | sovellusrakenteen suunnittelua |
 | 17.2. | 3    | sovellusrakenteen suunnittelua |
-| 18.2. | 5.5  |  |
+| 18.2. | 5.5  | komponenttien jakoa pienimpiin osiin |
+| 20.2. | 2.5  | react-routerin reititystä |
+| 21.2. | 8.5  | material ui -tyylien lisäystä komponentteihin |
+| 22.2. | 5    | material ui -tyylien lisäystä komponentteihin |
 
 - [projektin toteutus](https://github.com/fullstackopen-2019/misc/blob/master/projekti.md)
 - [kirjanpitoesimerkki](https://github.com/mluukkai/OtmTodoApp/blob/master/dokumentaatio/tuntikirjanpito.md)
