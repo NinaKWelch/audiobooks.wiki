@@ -25,8 +25,9 @@
 | 17.2. | 3    | sovellusrakenteen suunnittelua |
 | 18.2. | 5.5  | komponenttien jakoa pienimpiin osiin |
 | 20.2. | 2.5  | react-routerin reititystä |
-| 21.2. | 8.5  | material ui -tyylien lisäystä komponentteihin |
-| 22.2. | 5    | material ui -tyylien lisäystä komponentteihin |
+| 21.2. | 8.5  | material ui -tyylien koodausta |
+| 22.2. | 5    | ref:n käyttöönotto audio-elementissä ja komponentin jakoa pienimpiin osiin |
+| 23.2. | 7    | tekstin linkittäminen äänitykseen |
 
 - [projektin toteutus](https://github.com/fullstackopen-2019/misc/blob/master/projekti.md)
 - [kirjanpitoesimerkki](https://github.com/mluukkai/OtmTodoApp/blob/master/dokumentaatio/tuntikirjanpito.md)
