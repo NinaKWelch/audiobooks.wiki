@@ -17,7 +17,13 @@
 | 9.2.  | 3    | viiden uuden kirjan linkit lisätty tietokantaan |
 | 9.2.  | 1    | kirjakerho- ja käyttäjäesimerkit lisätty tietokantaan |
 | 10.2. | 4.5  | laajemman tietokannan suunnittelu ja lisäys kehitystietokantaan |
-| 11.2. | 2.5  | laajemman tietokannan lisäys kehitystietokantaan |
+| 11.2. | 5    | laajemman tietokannan lisäys kehitystietokantaan |
+| 11.2. | 5    | laajemman tietokannan lisäys kehitystietokantaan |
+| 12.2. | 7    | reduxin käyttöönotto ja tietokannan reducerit |
+| 15.2. | 6.5  | react-routerin  muutoksia komponettehin |
+| 16.2. | 1    | sovellusrakenteen suunnittelua |
+| 17.2. | 3    | sovellusrakenteen suunnittelua |
+| 18.2. | 5.5  |  |
 
 - [projektin toteutus](https://github.com/fullstackopen-2019/misc/blob/master/projekti.md)
 - [kirjanpitoesimerkki](https://github.com/mluukkai/OtmTodoApp/blob/master/dokumentaatio/tuntikirjanpito.md)
