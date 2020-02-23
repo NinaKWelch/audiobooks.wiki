@@ -24,7 +24,7 @@
 | 16.2. | 1    | sovellusrakenteen suunnittelua |
 | 17.2. | 3    | sovellusrakenteen suunnittelua |
 | 18.2. | 5.5  | komponenttien jakoa pienimpiin osiin |
-| 20.2. | 2.5  | react-routerin reititystä |
+| 20.2. | 2.5  | react-routerin reititystä ja komponenttien jakoa pienimpiin osiin |
 | 21.2. | 8.5  | material ui -tyylien koodausta |
 | 22.2. | 5    | ref:n käyttöönotto audio-elementissä ja komponentin jakoa pienimpiin osiin |
 | 23.2. | 7    | tekstin linkittäminen äänitykseen ja muita parannuksia |
